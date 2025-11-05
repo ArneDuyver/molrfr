@@ -1,0 +1,13 @@
+INSTALLATION INSTRUCTIONS
+1. Make sure you have GHC and Cabal installed.
+
+2. Then run these commands to install the dependencies:
+-> cabal update
+-> cabal install --lib Yampa
+-> cabal install --lib generic-deriving
+
+3. Once installed, you can run:
+-> ghci haskell_tutorial.hs
+and then call `main`.
+
+4. 'Ctrl + d' om de console te exiten

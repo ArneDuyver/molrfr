@@ -1,0 +1,12 @@
+:set -XArrows
+:set -XDeriveGeneric
+-- To make sure Yampa is found, explicitly include its package:
+:set -package Yampa
+:set -package Generics
+
+:set -v FRP.Yampa
+:set -v GHC.Generics
+
+:load haskell_tutorial.hs
+import FRP.Yampa
+import GHC.Generics
